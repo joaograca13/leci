@@ -1,0 +1,3 @@
+categoria;desconto
+entrada;20
+sobremesa;10

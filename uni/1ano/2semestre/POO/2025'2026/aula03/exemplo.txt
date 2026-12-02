@@ -1,0 +1,17 @@
+Nome	NotaT	NotaP
+Ana	11.3	9.3
+Beatriz	16.7	5.1
+Bruno	7.8	18.9
+Carlos	10.6	15.9
+Diogo	16.9	5.9
+Eduardo	1.9	12.7
+Luis	17.6	4.8
+Manuel	0.7	12.1
+Maria	8.7	8.6
+Nuno	19.2	1.4
+Ricardo	17.5	3.4
+Rita	11.6	11.4
+Rui	7.2	8.5
+Teresa	1.9	1.4
+Vitor	19.3	14.9
+Zé	0	12.1
